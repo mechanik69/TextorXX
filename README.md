@@ -8,7 +8,7 @@ Textor(XX) was built in Partnership with Gemini / Gemini Helium.
 
 A calm, fast, portable native Windows 11 64-bit plain-text editor, built to let you write without getting in your way. No installer, no clutter, just unzip and start typing.
 
-Head over to **[Releases](https://github.com/mechanik69/Textor/releases)** to grab the latest build *(ignore the two `Source code` archives GitHub adds automatically—pick a `Textor-x86_64-v3` or `Textor-Zen4` download instead)*.
+Head over to **[Releases](https://github.com/mechanik69/Textor/releases)** to grab the latest build *(ignore the two `Source code` archives GitHub adds automatically, pick a `Textor-x86_64-v3` or `Textor-Zen4` download instead)*.
 
 ---
 
