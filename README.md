@@ -1,7 +1,3 @@
-Textor(XX) was built in Partnership with Gemini / Gemini Helium.
-===================================================================
-
-
 # Textor(XX)
 
 **Plain Text Editor**
